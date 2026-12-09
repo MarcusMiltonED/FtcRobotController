@@ -1,15 +1,18 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.teamcode.Subsystems;
 
 
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
+import org.firstinspires.ftc.teamcode.Constants;
+import org.firstinspires.ftc.teamcode.Functions;
+
 public class Drivetrain {
     // test
     // Declaring some motors
     private DcMotor leftMotor;
-    private DcMotor rightMotor;
 
+    private DcMotor rightMotor;
     // Some motor IDs
     private String LMOTORID = Integer.toString(Constants.LMOTORID);
     private String RMOTORID = Integer.toString(Constants.RMOTORID);

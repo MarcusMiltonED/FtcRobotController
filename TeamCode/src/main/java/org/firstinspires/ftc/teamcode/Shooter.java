@@ -1,14 +1,13 @@
 package org.firstinspires.ftc.teamcode;
-
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class Shooter {
 
+
     //Shooter motor
     private DcMotor motorShooter;
     private double ticksPerRev; // revolution
-
     public void init(HardwareMap haMap) {
         // touch sensor code
 

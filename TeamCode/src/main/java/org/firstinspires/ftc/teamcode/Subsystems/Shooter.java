@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.teamcode.Subsystems;
 
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
@@ -19,9 +19,9 @@ public class Shooter {
 
     }
 
-    public void setMotorSpeed(double speed){
+    public static void setMotorSpeed(double speed){
         // accepts values from -1.0 = 1.0
-        motorShooter.setPower(speed);
+        //motorShooter.setPower(speed);
     }
 
     public double getMotorRevs() {

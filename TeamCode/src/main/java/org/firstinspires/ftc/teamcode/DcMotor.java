@@ -18,6 +18,7 @@ public class DcMotor extends OpMode {
     @Override
     public void loop(){
         shooter.setMotorSpeed(0.5);
+        telemetry.addData()
     }
 
 }

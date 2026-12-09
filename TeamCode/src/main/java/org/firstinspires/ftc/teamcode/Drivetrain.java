@@ -1,5 +1,33 @@
 package org.firstinspires.ftc.teamcode;
 
+
+import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.HardwareMap;
+
 public class Drivetrain {
     // test
+    // Declaring some motors
+    private DcMotor leftMotor;
+    private DcMotor rightMotor;
+
+    // Some motor IDs
+    private String LMOTORID = Integer.toString(Constants.LMOTORID);
+    private String RMOTORID = Integer.toString(Constants.RMOTORID);
+
+    public void init(HardwareMap hwMap){
+        leftMotor = hwMap.get(DcMotor.class, LMOTORID );
+        leftMotor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+
+        rightMotor = hwMap.get(DcMotor.class, RMOTORID );
+        rightMotor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+    }
+
+    public void setLeftMotor (double speed){
+        speed = Functions.Clamp(speed);
+        leftMotor.setPower(speed);
+    }
+    public void setRightMotor (double speed){
+        speed = Functions.Clamp(speed);
+        rightMotor.setPower(speed);
+    }
 }

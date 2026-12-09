@@ -1,0 +1,26 @@
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+
+@TeleOp
+public class DcMotor extends OpMode {
+
+    Shooter shooter = new Shooter();
+
+
+    @Override
+    public void init(){
+        shooter.init(hardwareMap);
+
+    }
+
+    @Override
+    public void loop(){
+        shooter.setMotorSpeed(0.5);
+        telemetry.addData()
+    }
+
+}
+
+

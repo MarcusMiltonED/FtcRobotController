@@ -10,12 +10,12 @@ import org.firstinspires.ftc.teamcode.Functions;
 public class Drivetrain {
     // test
     // Declaring some motors
-    private static DcMotor leftMotor;
+    private DcMotor leftMotor;
 
-    private static DcMotor rightMotor;
+    private DcMotor rightMotor;
     // Some motor IDs
-    private String LMOTORID = Integer.toString(Constants.LMOTORID);
-    private String RMOTORID = Integer.toString(Constants.RMOTORID);
+    private final String LMOTORID = Integer.toString(Constants.LMOTORID);
+    private final String RMOTORID = Integer.toString(Constants.RMOTORID);
 
     public void init(HardwareMap hwMap){
         leftMotor = hwMap.get(DcMotor.class, LMOTORID );
@@ -25,12 +25,16 @@ public class Drivetrain {
         rightMotor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
     }
 
-    public static void setLeftMotor (double speed){
+    public void setLeftMotor (double speed){
         speed = Functions.Clamp(speed);
         leftMotor.setPower(speed);
     }
-    public static void setRightMotor (double speed){
+    public void setRightMotor (double speed){
         speed = Functions.Clamp(speed);
         rightMotor.setPower(speed);
+    }
+
+    public int getLeftMotor(){
+        return rightMotor.getCurrentPosition();
     }
 }

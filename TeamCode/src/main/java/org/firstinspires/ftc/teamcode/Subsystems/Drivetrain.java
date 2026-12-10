@@ -34,7 +34,11 @@ public class Drivetrain {
         rightMotor.setPower(speed);
     }
 
-    public int getLeftMotor(){
+    //TODO: convert rotations to meters
+    public int getLeftPosition(){
+        return leftMotor.getCurrentPosition();
+    }
+    public int getRightPosition(){
         return rightMotor.getCurrentPosition();
     }
 }

@@ -1,19 +1,17 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.teamcode.Commands;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-import org.firstinspires.ftc.teamcode.Subsystems.Drivetrain;
+import org.firstinspires.ftc.teamcode.RobotContainer;
 
 @TeleOp
 public class GTA_Drive extends OpMode {
 
-    private Drivetrain drivetrain = new Drivetrain();
 
     @Override
     public void init() {
-        //Hello
-        drivetrain.init((hardwareMap));
+        RobotContainer.drivetrain.init((hardwareMap));
     }
 
     @Override
@@ -27,8 +25,8 @@ public class GTA_Drive extends OpMode {
 
         double leftSpeed = speed - gamepad1.left_stick_x;
         double rightSpeed = speed + gamepad1.left_stick_x;
-        drivetrain.setLeftMotor(leftSpeed);
-        drivetrain.setRightMotor(rightSpeed);
+        RobotContainer.drivetrain.setLeftMotor(leftSpeed);
+        RobotContainer.drivetrain.setRightMotor(rightSpeed);
 
     }
 }

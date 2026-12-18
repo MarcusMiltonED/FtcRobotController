@@ -2,20 +2,16 @@ package org.firstinspires.ftc.teamcode.Commands;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+import com.qualcomm.robotcore.hardware.Gamepad;
 
 import org.firstinspires.ftc.teamcode.RobotContainer;
 
-@TeleOp
-public class GTA_Drive extends OpMode {
+public class GTA_Drive {
 
 
-    @Override
-    public void init() {
-        RobotContainer.drivetrain.init((hardwareMap));
-    }
+    public void init() {}
 
-    @Override
-    public void loop() {
+    public void loop(Gamepad gamepad1, Gamepad gamepad2) {
 
         // speed
 

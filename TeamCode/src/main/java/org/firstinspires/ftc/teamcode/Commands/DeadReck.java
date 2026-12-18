@@ -1,5 +1,7 @@
 package org.firstinspires.ftc.teamcode.Commands;
 
+import static org.firstinspires.ftc.robotcore.external.BlocksOpModeCompanion.telemetry;
+
 import org.firstinspires.ftc.teamcode.Functions;
 import org.firstinspires.ftc.teamcode.RobotContainer;
 
@@ -23,8 +25,11 @@ public class DeadReck {
         double rightDeltaDist = RobotContainer.drivetrain.getRightPosition() - lastRightPosition;
         double deltaDist = (leftDeltaDist - rightDeltaDist) / 2;
 
-        x += deltaDist * Math.cos(Functions.degToRad(heading));
-        y += deltaDist * Math.sin(Functions.degToRad(heading));
+        x += deltaDist * Math.sin(Functions.degToRad(heading));
+        y += deltaDist * Math.cos(Functions.degToRad(heading));
+
+        lastLeftPosition = RobotContainer.drivetrain.getLeftPosition();
+        lastRightPosition = RobotContainer.drivetrain.getRightPosition();
     }
 
     public double getX() { return x; }
